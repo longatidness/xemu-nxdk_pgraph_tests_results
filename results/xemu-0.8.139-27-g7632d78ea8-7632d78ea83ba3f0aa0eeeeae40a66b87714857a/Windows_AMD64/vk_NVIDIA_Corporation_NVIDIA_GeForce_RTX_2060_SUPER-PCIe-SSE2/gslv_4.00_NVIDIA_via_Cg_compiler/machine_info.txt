@@ -8,5 +8,6 @@ GL_VENDOR: NVIDIA Corporation
 GL_RENDERER: NVIDIA GeForce RTX 2060 SUPER/PCIe/SSE2
 GL_VERSION: 4.0.0 NVIDIA 617.42
 GL_SHADING_LANGUAGE_VERSION: 4.00 NVIDIA via Cg compiler
-GL geometry shader winding: 0, 0, 0, 0Selected physical device: NVIDIA GeForce RTX 2060 SUPER
+GL geometry shader winding: 0, 0, 0, 0
+Selected physical device: NVIDIA GeForce RTX 2060 SUPER
 - VK_RENDERER (added by hand: run with --use-vulkan; the Windows runner does not record the Vulkan device lines)
